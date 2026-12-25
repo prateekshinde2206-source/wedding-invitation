@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Amita';
+  src: url('/fonts/Amita-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #faf2e1;
+  color: #3a2508;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.font-indian {
+  font-family: 'Amita', Georgia, serif;
+}
+
+.font-editorial {
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.text-royal-gold {
+  color: #a67414;
+}
+
+/* Subtle luxury arch top */
+.editorial-arch {
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+}
+
+/* Hide scrollbars cleanly across all browsers while keeping scrolling smooth */
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
